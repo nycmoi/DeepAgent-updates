@@ -1,8 +1,8 @@
 {
-    "versionCode":  15,
-    "versionName":  "2.0.4",
-    "apkUrl":  "https://github.com/nycmoi/DeepAgent-updates/releases/download/v2.0.4/DeepAgent-2.0.4.apk",
-    "sha256":  "578b97860c7030a8fd308d52a1ede772a9ff78e5ad212a6079dad729d699775b",
-    "sizeBytes":  7748972,
-    "changelog":  "Deep Agent 2.0.4: обратная связь прямо из приложения — меню ⋮ или боковое меню → «Обратная связь»: ошибка/предложение/другое, письмо на почту или Issue на GitHub, можно приложить сведения об устройстве."
+    "versionCode":  16,
+    "versionName":  "2.0.5",
+    "apkUrl":  "https://github.com/nycmoi/DeepAgent-updates/releases/download/v2.0.5/DeepAgent-2.0.5.apk",
+    "sha256":  "49109c6ae81c46fb0d416e0c7501ae42635997f8dd753f6cf9b4184559d0d0b8",
+    "sizeBytes":  7748996,
+    "changelog":  "Deep Agent 2.0.5: форма «Обратная связь» — исправлен текст подсказки (виден email) и подписи кнопок типа обращения."
 }
