@@ -1,8 +1,8 @@
 {
-    "versionCode":  14,
-    "versionName":  "2.0.3",
-    "apkUrl":  "https://github.com/nycmoi/DeepAgent-updates/releases/download/v2.0.3/DeepAgent-2.0.3.apk",
-    "sha256":  "4fe5f0f2778d788be9d9e533d2f88287ed990cf4b9f097c0b7f98efedfd25ddb",
-    "sizeBytes":  7730782,
-    "changelog":  "Deep Agent 2.0.3: обновления приходят с GitHub автоматически (адрес репозитория nycmoi/DeepAgent-updates прописан по умолчанию, проверка при запуске раз в сутки и в меню ⋮ → «Проверить обновления»); манифест читается через GitHub API без задержки кэша."
+    "versionCode":  15,
+    "versionName":  "2.0.4",
+    "apkUrl":  "https://github.com/nycmoi/DeepAgent-updates/releases/download/v2.0.4/DeepAgent-2.0.4.apk",
+    "sha256":  "578b97860c7030a8fd308d52a1ede772a9ff78e5ad212a6079dad729d699775b",
+    "sizeBytes":  7748972,
+    "changelog":  "Deep Agent 2.0.4: обратная связь прямо из приложения — меню ⋮ или боковое меню → «Обратная связь»: ошибка/предложение/другое, письмо на почту или Issue на GitHub, можно приложить сведения об устройстве."
 }
