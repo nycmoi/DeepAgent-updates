@@ -1,8 +1,8 @@
 {
-    "versionCode":  12,
-    "versionName":  "2.0.1",
-    "apkUrl":  "https://github.com/nycmoi/DeepAgent-updates/releases/download/v2.0.1/DeepAgent-2.0.1.apk",
-    "sha256":  "9d3db678baec08446f695d797182ce1c059b7c54b2a9275167123c556eb8a237",
-    "sizeBytes":  7772205,
-    "changelog":  "Deep Agent 2.0.1: встроенное автообновление (меню ⋮ → «Проверить обновления», Настройки → «Обновления»), проверка SHA-256, установка через системный установщик."
+    "versionCode":  13,
+    "versionName":  "2.0.2",
+    "apkUrl":  "https://github.com/nycmoi/DeepAgent-updates/releases/download/v2.0.2/DeepAgent-2.0.2.apk",
+    "sha256":  "1fd15b0756661ce1a22e659f5e163508d1a59181f924ca3456acbf011b51c6d6",
+    "sizeBytes":  7730418,
+    "changelog":  "Deep Agent 2.0.2: адрес обновлений на GitHub (nycmoi/DeepAgent-updates) прописан по умолчанию — обновления проверяются автоматически при запуске (раз в сутки) и через меню ⋮ → «Проверить обновления»."
 }
